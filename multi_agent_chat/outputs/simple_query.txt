@@ -1,0 +1,18 @@
+Timestamp: 2025-09-08T15:47:06.327215Z
+Task ID: 34a8edb1
+TRACE:
+{'event': 'plan', 'plan': ['research', 'analysis'], 'complexity': 'simple', 'prior_context': 'no_similar_knowledge'}
+{'event': 'research.done', 'num_results': 4}
+{'event': 'analysis.done', 'summary': 'Transformer efficiency hinges on attention complexity (quadratic in sequence length for vanilla attention), parallelism ...'}
+
+FINAL:
+Question: What are the main types of neural networks?
+Key findings:
+ - Neural Networks Overview: Main types include feedforward networks (MLP), convolutional neural networks (CNN), recurrent neural networks (RNN), transformers. Each serves different data modalities. (src=mock://encyclopedia/nn_overview)
+ - Transformer Architectures: Transformers rely on self-attention. Variants include Encoder-only (BERT), Decoder-only (GPT), and Encoder-Decoder (T5). Efficiency depends on attention complexity, sequence length, and hardware. (src=mock://papers/transformers_101)
+ - Optimization Techniques: Gradient Descent, SGD, Momentum, RMSProp, Adam, AdamW, Adagrad. Adam/AdamW often converge faster; SGD with momentum strong for large-scale vision tasks. (src=mock://blog/optimizers)
+Analysis:
+Transformer efficiency hinges on attention complexity (quadratic in sequence length for vanilla attention), parallelism opportunities, and memory bandwidth. Encoder-only (BERT) excels at bidirectional understanding; decoder-only (GPT) is strong for generation; encoder-decoder (T5) suits seq2seq. Trade-offs: accuracy vs. compute/memory; long-context demands sparse/linear attention; hardware utilization (TPUs/GPUs) affects throughput/latency.
+Considerations: Speed vs. accuracy trade-offs; Data modality alignment; Compute/memory constraints; Maturity and tooling ecosystem
+
+CONFIDENCE: 0.85

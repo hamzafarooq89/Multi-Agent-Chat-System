@@ -1,0 +1,7 @@
+version: "3.8"
+services:
+  multi-agent-chat:
+    build: .
+    image: multi-agent-chat:latest
+    container_name: multi-agent-chat
+    tty: true
